@@ -1,5 +1,4 @@
-<script setup>
-import Header from './components/Header.vue';
+<script setup>import Header from './components/Header.vue';
 import Balance from './components/Balance.vue';
 import IncomBExpenses from './components/IncomBExpenses.vue';
 import AddTransaction from './components/AddTransaction.vue';

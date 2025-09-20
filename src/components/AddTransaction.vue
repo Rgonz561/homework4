@@ -12,6 +12,6 @@
     <label for="amount">Enter Transaction Amount</label>
     <input type="text" id="amount" v-model="amount" placeholder="Enter Amount...">
     </div>
-
+   
     </form>
 </template>
